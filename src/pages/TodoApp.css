@@ -1,0 +1,14 @@
+.TodoApp {
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+  padding: 20px;
+  /* border: 1px solid #528f5f; */
+
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+
+  color: #528f5f;
+}

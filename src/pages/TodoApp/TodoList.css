@@ -1,0 +1,24 @@
+.TodoList .searchbar {
+  margin-bottom: 20px;
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #528f5f;
+  box-sizing: border-box;
+  padding: 15px 0px;
+}
+
+.TodoList .searchbar:focus {
+  outline: none;
+  border-bottom: 1px solid #528f5f;
+}
+
+.TodoList .list_wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.TodoList button {
+  background-color: #528f5f;
+  color: white;
+}

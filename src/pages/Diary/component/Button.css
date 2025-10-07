@@ -1,0 +1,25 @@
+.Button {
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 18px;
+  white-space: nowrap;
+  font-family: "Nanum Pen Script";
+  height: 40px; /* 원하는 높이 지정 */
+}
+
+.Button_default {
+  background-color: #eaeef8;
+  color: #4c59a3;
+}
+
+.Button_positive {
+  background-color: #4c59a3;
+  color: white;
+}
+
+.Button_negative {
+  background-color: #be1616;
+  color: white;
+}

@@ -1,0 +1,27 @@
+.Counter {
+  margin: 0 auto;
+  width: 500px;
+  color: rgb(55, 114, 224);
+}
+
+.Counter > section {
+  padding: 20px;
+  background-color: rgb(242, 250, 255);
+  border: 1px solid rgb(183, 193, 255);
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.Counter button {
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(216, 222, 255);
+  margin: 0px 2px;
+  border-radius: 15px;
+  color: rgb(55, 114, 224);
+}
+
+.Counter input {
+  border-color: rgb(216, 222, 255);
+  background-color: white;
+  border: 1px solid rgb(216, 222, 255);
+}

@@ -1,0 +1,20 @@
+.Diary {
+  font-family: "Noto Sans KR", cursive;
+  font-weight: 400;
+  font-size: 20px;
+  font-style: normal;
+  padding: 0px 300px;
+}
+
+.DiaryHeader a {
+  color: #182542;
+}
+
+.DiaryHeader a:hover {
+  color: #897ea7;
+}
+
+.DiaryContent {
+  color: #4c59a3;
+  padding: 20px 0px;
+}

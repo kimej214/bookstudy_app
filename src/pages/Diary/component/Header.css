@@ -1,0 +1,25 @@
+.Header button {
+  font-family: "Nanum Pen Script";
+}
+
+.Header {
+  position: relative; /* 자식 absolute 기준 */
+  padding: 20px;
+  border-bottom: 1px solid #e2e2e2;
+  display: flex;
+  justify-content: space-between; /* 양쪽 버튼은 끝으로 */
+  align-items: center;
+}
+
+.Header .header_title {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%); /* 정확히 가운데 */
+  font-size: 100%;
+  white-space: nowrap; /* 줄바꿈 방지 */
+}
+
+.Header .header_left,
+.Header .header_right {
+  z-index: 1; /* 제목보다 뒤로 안 가게 */
+}

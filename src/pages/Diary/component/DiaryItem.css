@@ -1,0 +1,52 @@
+.DiaryItem {
+  border-bottom: 1px solid #e2e2e2;
+  padding: 15px 0px;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px; /* 아이콘 옆 여백 */
+}
+
+.DiaryItem .img_section {
+  cursor: pointer;
+  min-width: 120px;
+  height: 80px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+}
+
+.DiaryItem .info_section {
+  display: flex;
+  flex: 1; /* 남는 공간 다 차지 */
+  flex-direction: column; /* 날짜 아래 mock 글자 내려가게 */
+  align-items: flex-start; /* ⬅️ 왼쪽 정렬 */
+  text-align: left; /* ⬅️ 글자도 왼쪽 정렬 */
+}
+
+.DiaryItem .info_section .date_wrapper {
+  font-size: 30px;
+}
+
+.DiaryItem .img_section_1 {
+  background-color: #64c964;
+}
+
+.DiaryItem .img_section_2 {
+  background-color: #9dd772;
+}
+
+.DiaryItem .img_section_3 {
+  background-color: #fdce17;
+}
+
+.DiaryItem .img_section_4 {
+  background-color: #fd8446;
+}
+
+.DiaryItem .img_section_5 {
+  background-color: #fd565f;
+}
+
+.DiaryItem .img_section img {
+  width: 50%;
+}
